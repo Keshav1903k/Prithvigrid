@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-black: #0D0D0D;
+  --color-brand-dark: #121212;
+  --color-brand-gray: #1E1E1E;
+  --color-brand-light: #F5F5F5;
+  --color-brand-white: #FFFFFF;
+  --color-brand-gold: #C5A059;
+  --color-brand-concrete: #8E8D8A;
+
+  --font-sans: "Inter", "Satoshi", sans-serif;
+  --font-serif: "Playfair Display", "Cormorant Garamond", serif;
+}
+
+@layer base {
+  :root {
+    --background: #0D0D0D;
+    --foreground: #F5F5F5;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.02);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+  
+  .glass-dark {
+    background: rgba(13, 13, 13, 0.7);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .text-gold {
+    color: var(--color-brand-gold);
+  }
+  
+  .bg-gold {
+    background-color: var(--color-brand-gold);
+  }
+
+  .border-gold {
+    border-color: var(--color-brand-gold);
+  }
+
+  .editorial-divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(197, 160, 89, 0.3), transparent);
+  }
+}
