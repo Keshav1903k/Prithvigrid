@@ -10,37 +10,27 @@ const Hero = () => {
         initial={{ scale: 1.1 }}
         animate={{ scale: 1 }}
         transition={{ duration: 10, ease: "linear" }}
-        className="absolute inset-0 z-0"
+        className="absolute inset-0 z-0 bg-brand-black"
       >
-        <div className="absolute inset-0 bg-brand-black/50 z-10" />
+        <div className="absolute inset-0 bg-brand-black/35 z-10" />
         <img
           src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2075&q=80"
           alt="Luxury Architecture"
-          className="w-full h-full object-cover"
+          className="w-full h-full object-cover opacity-55"
         />
       </motion.div>
 
       {/* Cinematic Gradient Overlays */}
-      <div className="absolute inset-0 z-[5] bg-gradient-to-b from-brand-black/60 via-transparent to-brand-black" />
-      <div className="absolute inset-0 z-[5] bg-gradient-to-r from-brand-black via-transparent to-transparent" />
+      <div className="absolute inset-0 z-[5] bg-gradient-to-b from-brand-black/45 via-transparent to-brand-black" />
+      <div className="absolute inset-0 z-[5] bg-gradient-to-r from-brand-black/70 via-transparent to-transparent" />
 
-      <div className="container mx-auto px-6 md:px-12 relative z-30 pt-32 pb-48">
+      <div className="container mx-auto px-6 md:px-12 relative z-30 pt-44 pb-20">
         <div className="max-w-4xl">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-          >
-            <span className="inline-block text-[10px] uppercase tracking-[0.4em] text-brand-gold mb-6 font-medium">
-              Architectural Excellence
-            </span>
-          </motion.div>
-
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.2, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
-            className="text-6xl md:text-8xl lg:text-9xl font-serif leading-[1.05] text-white mb-8"
+            transition={{ duration: 1.2, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+            className="text-5xl md:text-7xl lg:text-8xl font-serif leading-[1.1] text-white mb-6"
           >
             Building the <br />
             <span className="italic">Timeless</span>
@@ -49,8 +39,8 @@ const Hero = () => {
           <motion.p
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
-            className="text-lg md:text-xl text-brand-light/70 mb-12 max-w-xl font-light leading-relaxed"
+            transition={{ duration: 1.2, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
+            className="text-base md:text-lg text-brand-light/70 mb-8 max-w-xl font-light leading-relaxed"
           >
             Handcrafted spaces that blend structural precision with cinematic atmosphere. We create enduring legacies through the lens of modern masonry.
           </motion.p>
@@ -58,7 +48,7 @@ const Hero = () => {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.2, delay: 0.6, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 1.2, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
             className="flex flex-wrap items-center gap-8 mb-20"
           >
             <Link
@@ -76,12 +66,10 @@ const Hero = () => {
             </Link>
           </motion.div>
         </div>
-      </div>
 
-      {/* Floating Bottom Stats */}
-      <div className="absolute bottom-12 left-0 right-0 z-20 pointer-events-none">
-        <div className="container mx-auto px-6 md:px-12">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-12 border-t border-brand-white/10 pt-12">
+        {/* Bottom Stats Grid - Placed in-flow with mt-20 */}
+        <div className="mt-20 border-t border-brand-white/10 pt-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             {[
               { label: 'Industry Mastery', value: '15+ Years' },
               { label: 'Global Recognitions', value: '40+ Awards' },
@@ -91,7 +79,7 @@ const Hero = () => {
                 key={i}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 1, delay: 1 + (i * 0.2), ease: [0.16, 1, 0.3, 1] }}
+                transition={{ duration: 1, delay: 0.8 + (i * 0.2), ease: [0.16, 1, 0.3, 1] }}
                 className="pointer-events-auto"
               >
                 <div className="text-3xl md:text-4xl font-serif text-white mb-3">{stat.value}</div>

@@ -22,7 +22,7 @@ const ServicesPreview = () => {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-1">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {services.map((service, i) => (
             <motion.div
               key={service.id}
@@ -30,12 +30,12 @@ const ServicesPreview = () => {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: i * 0.1 }}
               viewport={{ once: true }}
-              className="group relative h-96 overflow-hidden flex items-end p-8 border border-brand-white/5"
+              className="group relative h-96 overflow-hidden flex items-end p-8 border border-brand-white/10 rounded-sm"
             >
               <div className="absolute inset-0 bg-brand-gray/20 group-hover:bg-brand-gold/10 transition-colors duration-500" />
               <div className="relative z-10 transition-transform duration-500 group-hover:-translate-y-2">
-                <h3 className="text-xl font-serif text-white mb-4 group-hover:text-brand-gold transition-colors">{service.title}</h3>
-                <Link to="/services" className="text-[9px] uppercase tracking-[0.3em] text-brand-concrete group-hover:text-white transition-colors">
+                <h3 className="text-2xl font-serif text-white mb-4 group-hover:text-brand-gold transition-colors leading-snug">{service.title}</h3>
+                <Link to="/services" className="text-[10px] uppercase tracking-[0.3em] text-brand-concrete group-hover:text-white transition-colors">
                   Details
                 </Link>
               </div>

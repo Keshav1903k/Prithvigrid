@@ -33,26 +33,26 @@ const Contact = () => {
             <form className="space-y-12" onSubmit={(e) => e.preventDefault()}>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
                 <div className="space-y-4">
-                  <label className="text-[10px] uppercase tracking-[0.3em] text-brand-gold font-bold">Full Name</label>
+                  <label className="text-xs uppercase tracking-[0.3em] text-brand-gold font-bold">Full Name</label>
                   <input 
                     type="text" 
-                    className="w-full bg-transparent border-b border-brand-white/10 text-white py-4 focus:outline-none focus:border-brand-gold transition-colors font-light text-xl"
+                    className="w-full bg-transparent border-b border-brand-white/10 text-white py-4 focus:outline-none focus:border-brand-gold transition-colors font-normal text-2xl"
                     placeholder="Enter your name"
                   />
                 </div>
                 <div className="space-y-4">
-                  <label className="text-[10px] uppercase tracking-[0.3em] text-brand-gold font-bold">Email Address</label>
+                  <label className="text-xs uppercase tracking-[0.3em] text-brand-gold font-bold">Email Address</label>
                   <input 
                     type="email" 
-                    className="w-full bg-transparent border-b border-brand-white/10 text-white py-4 focus:outline-none focus:border-brand-gold transition-colors font-light text-xl"
+                    className="w-full bg-transparent border-b border-brand-white/10 text-white py-4 focus:outline-none focus:border-brand-gold transition-colors font-normal text-2xl"
                     placeholder="Enter your email"
                   />
                 </div>
               </div>
 
               <div className="space-y-4">
-                <label className="text-[10px] uppercase tracking-[0.3em] text-brand-gold font-bold">Project Type</label>
-                <select className="w-full bg-transparent border-b border-brand-white/10 text-brand-concrete py-4 focus:outline-none focus:border-brand-gold transition-colors font-light text-xl appearance-none cursor-pointer">
+                <label className="text-xs uppercase tracking-[0.3em] text-brand-gold font-bold">Project Type</label>
+                <select className="w-full bg-transparent border-b border-brand-white/10 text-brand-concrete py-4 focus:outline-none focus:border-brand-gold transition-colors font-normal text-2xl appearance-none cursor-pointer">
                   <option value="" disabled selected>Select a service</option>
                   <option value="residential" className="bg-brand-black">Residential Construction</option>
                   <option value="renovation" className="bg-brand-black">Luxury Renovation</option>
@@ -62,10 +62,10 @@ const Contact = () => {
               </div>
 
               <div className="space-y-4">
-                <label className="text-[10px] uppercase tracking-[0.3em] text-brand-gold font-bold">Project Vision</label>
+                <label className="text-xs uppercase tracking-[0.3em] text-brand-gold font-bold">Project Vision</label>
                 <textarea 
                   rows={4}
-                  className="w-full bg-transparent border-b border-brand-white/10 text-white py-4 focus:outline-none focus:border-brand-gold transition-colors font-light text-xl resize-none"
+                  className="w-full bg-transparent border-b border-brand-white/10 text-white py-4 focus:outline-none focus:border-brand-gold transition-colors font-normal text-2xl resize-none"
                   placeholder="Tell us about your project legacy..."
                 ></textarea>
               </div>
@@ -87,11 +87,11 @@ const Contact = () => {
             className="lg:col-span-5 lg:pl-24 space-y-24"
           >
             <div>
-              <h4 className="text-[10px] uppercase tracking-[0.4em] text-brand-gold mb-8 font-bold">Global Studio</h4>
+              <h4 className="text-xs uppercase tracking-[0.4em] text-brand-gold mb-8 font-bold">Global Studio</h4>
               <div className="space-y-12">
                 <div className="flex items-start gap-6">
                   <MapPin className="text-brand-gold flex-shrink-0" size={20} />
-                  <p className="text-white text-xl font-light leading-relaxed">
+                  <p className="text-white text-2xl font-normal leading-relaxed">
                     Level 42, The Landmark Building<br />
                     Connaught Place, New Delhi<br />
                     India, 110001
@@ -99,11 +99,11 @@ const Contact = () => {
                 </div>
                 <div className="flex items-center gap-6">
                   <Mail className="text-brand-gold flex-shrink-0" size={20} />
-                  <p className="text-white text-xl font-light">hello@prithvigrid.com</p>
+                  <p className="text-white text-2xl font-normal">hello@prithvigrid.com</p>
                 </div>
                 <div className="flex items-center gap-6">
                   <Phone className="text-brand-gold flex-shrink-0" size={20} />
-                  <p className="text-white text-xl font-light">+91 98765 43210</p>
+                  <p className="text-white text-2xl font-normal">+91 98765 43210</p>
                 </div>
               </div>
             </div>

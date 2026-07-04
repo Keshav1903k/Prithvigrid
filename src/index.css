@@ -1,24 +1,50 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Inter:wght@100..900&display=swap');
+
+:root {
+  --background: #E6E1DA;
+  --foreground: #1C1A17;
+
+  --dynamic-white: #1C1A17;
+  --dynamic-black: #E6E1DA;
+  
+  --brand-black: #EDE9E2;
+  --brand-dark: #DDD8CF;
+  --brand-gray: #CBC4B7;
+  --brand-light: #2E2C29;
+  --brand-white: #151412;
+  --brand-gold: #9D793C;
+  --brand-concrete: #66625B;
+  --brand-accent: #9D793C;
+
+  --glass-bg: rgba(28, 26, 23, 0.04);
+  --glass-border: rgba(28, 26, 23, 0.1);
+  --glass-bg-subtle: rgba(28, 26, 23, 0.02);
+  --glass-border-subtle: rgba(28, 26, 23, 0.06);
+  --glass-nav-bg: rgba(230, 225, 218, 0.85);
+}
 
 @theme {
-  --color-brand-black: #0D0D0D;
-  --color-brand-dark: #121212;
-  --color-brand-gray: #1E1E1E;
-  --color-brand-light: #F5F5F5;
-  --color-brand-white: #FFFFFF;
-  --color-brand-gold: #C5A059;
-  --color-brand-concrete: #8E8D8A;
+  --color-white: var(--dynamic-white);
+  --color-black: var(--dynamic-black);
 
-  --font-sans: "Inter", "Satoshi", sans-serif;
-  --font-serif: "Playfair Display", "Cormorant Garamond", serif;
+  --color-brand-black: var(--brand-black);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-gray: var(--brand-gray);
+  --color-brand-light: var(--brand-light);
+  --color-brand-white: var(--brand-white);
+  --color-brand-gold: var(--brand-gold);
+  --color-brand-concrete: var(--brand-concrete);
+  --color-brand-accent: var(--brand-accent);
+
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Montserrat", sans-serif;
+
+  --font-weight-light: 400;
+  --font-weight-extralight: 300;
 }
 
 @layer base {
-  :root {
-    --background: #0D0D0D;
-    --foreground: #F5F5F5;
-  }
-  
   html {
     scroll-behavior: smooth;
   }
@@ -27,8 +53,11 @@
     background-color: var(--background);
     color: var(--foreground);
     font-family: var(--font-sans);
+    font-weight: 400;
+    line-height: 1.6;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.5s ease, color 0.5s ease;
   }
 
   h1, h2, h3, h4, .font-serif {
@@ -38,17 +67,27 @@
 
 @layer utilities {
   .glass {
-    background: rgba(255, 255, 255, 0.02);
+    background: var(--glass-bg-subtle);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border-subtle);
+    transition: background-color 0.5s ease, border-color 0.5s ease;
   }
   
   .glass-dark {
-    background: rgba(13, 13, 13, 0.7);
+    background: var(--glass-nav-bg);
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border-subtle);
+    transition: background-color 0.5s ease, border-color 0.5s ease;
+  }
+
+  .glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    transition: background-color 0.5s ease, border-color 0.5s ease;
   }
 
   .text-gold {

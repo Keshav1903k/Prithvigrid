@@ -8,6 +8,7 @@ const Navbar = () => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const location = useLocation();
 
+
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
@@ -51,8 +52,8 @@ const Navbar = () => {
             <Link
               key={link.name}
               to={link.path}
-              className={`text-[11px] uppercase tracking-[0.2em] transition-all duration-300 hover:text-brand-gold ${
-                location.pathname === link.path ? 'text-brand-gold' : 'text-brand-light/60'
+              className={`text-xs font-semibold uppercase tracking-[0.25em] transition-all duration-300 hover:text-brand-gold ${
+                location.pathname === link.path ? 'text-brand-gold' : 'text-brand-white'
               }`}
             >
               {link.name}
@@ -60,19 +61,21 @@ const Navbar = () => {
           ))}
           <Link
             to="/contact"
-            className="ml-4 px-8 py-3 border border-brand-white/20 text-[11px] uppercase tracking-[0.2em] hover:bg-brand-white hover:text-brand-black transition-all duration-500"
+            className="ml-4 px-8 py-3 border border-brand-white/30 text-xs font-semibold uppercase tracking-[0.25em] hover:bg-brand-white hover:text-brand-black transition-all duration-500 text-brand-white"
           >
             Inquire
           </Link>
         </nav>
 
-        {/* Mobile Menu Toggle */}
-        <button
-          className="lg:hidden text-white"
-          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-        >
-          {isMobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
-        </button>
+        {/* Mobile Controls */}
+        <div className="flex items-center gap-4 lg:hidden">
+          <button
+            className="text-white"
+            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          >
+            {isMobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Navigation */}

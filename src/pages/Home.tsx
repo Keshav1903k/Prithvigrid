@@ -1,4 +1,5 @@
 import Hero from '../components/Hero';
+import AboutPreview from '../components/AboutPreview';
 import ProjectPreview from '../components/ProjectPreview';
 import Philosophy from '../components/Philosophy';
 import ServicesPreview from '../components/ServicesPreview';
@@ -8,6 +9,7 @@ const Home = () => {
   return (
     <div className="bg-brand-black">
       <Hero />
+      <AboutPreview />
       <ProjectPreview />
       <ServicesPreview />
       <Philosophy />
